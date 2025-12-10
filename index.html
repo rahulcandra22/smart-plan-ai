@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartPlant – AI Plant Health Detector</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>🌱 SmartPlant</h1>
+        <p>Sistem Cerdas berbasis AI untuk mendeteksi kesehatan tanaman Anda dengan cepat dan akurat.</p>
+        <button onclick="window.location='#deteksi'">Mulai Deteksi</button>
+    </div>
+
+    <!-- FEATURES SECTION -->
+    <div class="features">
+        <h2>Mengapa SmartPlant?</h2>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="">
+                <h3>AI Rule-Based</h3>
+                <p>Menganalisis kondisi tanaman berdasarkan pengetahuan pakar.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/2907/2907253.png" alt="">
+                <h3>Rekomendasi Perawatan</h3>
+                <p>Memberikan solusi yang tepat untuk meningkatkan kesehatan tanaman.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/2909/2909765.png" alt="">
+                <h3>Antarmuka Modern</h3>
+                <p>Desain ramah pengguna dengan tampilan elegan dan responsif.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- DETECTION FORM -->
+    <div id="deteksi" class="detector-section">
+        <div class="detector-box">
+            <h3>🔍 Deteksi Kesehatan Tanaman</h3>
+
+            <label>Jenis Tanaman</label>
+            <select id="jenis">
+                <option>Cabai</option>
+                <option>Tomat</option>
+                <option>Padi</option>
+                <option>Anggrek</option>
+            </select>
+
+            <label>Warna Daun</label>
+            <select id="daun">
+                <option value="hijau">Hijau</option>
+                <option value="kuning">Kuning</option>
+                <option value="coklat">Coklat</option>
+            </select>
+
+            <label>Kelembapan Tanah</label>
+            <select id="tanah">
+                <option value="basah">Basah</option>
+                <option value="lembap">Lembap</option>
+                <option value="kering">Kering</option>
+            </select>
+
+            <label>Kelembapan Udara</label>
+            <select id="udara">
+                <option value="tinggi">Tinggi</option>
+                <option value="sedang">Sedang</option>
+                <option value="rendah">Rendah</option>
+            </select>
+
+            <button class="detect-btn" onclick="deteksi()">Deteksi Sekarang</button>
+
+            <div id="output"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2025 SmartPlant AI – Sistem Cerdas Deteksi Tanaman
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
